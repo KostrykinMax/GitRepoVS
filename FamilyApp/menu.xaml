@@ -1,0 +1,20 @@
+﻿<Window x:Class="FamilyApp.menu"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FamilyApp"
+        mc:Ignorable="d"
+        Title="Меню" Height="450" Width="800" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <DockPanel VerticalAlignment="Top" HorizontalAlignment="Stretch" Height="20">
+            <Menu>
+                <MenuItem Header="Члены семьи" Click="MenuItem_Click"/>
+                <MenuItem Header="Платежи" Click="MenuItem_Click_1"/>
+                <MenuItem Header="Товары" Click="MenuItem_Click_2"/>
+                <MenuItem Header="Виды товаров" Click="MenuItem_Click_3"/>
+            </Menu>
+        </DockPanel>
+        <Label Content="Добро пожаловать!" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+    </Grid>
+</Window>

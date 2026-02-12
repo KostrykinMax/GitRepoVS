@@ -1,0 +1,32 @@
+﻿<Window x:Class="FamilyApp.GoodTypes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FamilyApp"
+        mc:Ignorable="d"
+        Title="Типы товаров" Height="450" Width="800" Background="#FFC5C3F7" 
+        Loaded="Window_Loaded" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="271*"/>
+            <RowDefinition Height="164*"/>
+        </Grid.RowDefinitions>
+
+        <DataGrid AutoGenerateColumns="False" Name="dgGoodTypes" 
+                  SelectionChanged="dgGoodTypes_SelectionChanged" Grid.Row="0">
+            <DataGrid.Columns>
+                <DataGridTextColumn Binding="{Binding good_type_id}" Header="ID"/>
+                <DataGridTextColumn Binding="{Binding good_type_name}" Header="Название типа"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <Label Content="Название типа" HorizontalAlignment="Left" Margin="10,5,0,0" VerticalAlignment="Top" Grid.Row="1"/>
+        <TextBox x:Name="nameTextBox" HorizontalAlignment="Left" Margin="10,31,0,0" Grid.Row="1" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" Height="30"/>
+
+        <Button Content="Добавить" HorizontalAlignment="Left" Margin="10,134,0,0" Grid.Row="1" VerticalAlignment="Top" Width="69" Click="AddButton_Click"/>
+        <Button Content="Изменить" HorizontalAlignment="Left" Margin="98,134,0,0" Grid.Row="1" VerticalAlignment="Top" Width="69" Click="EditButton_Click"/>
+        <Button Content="Удалить" HorizontalAlignment="Left" Margin="187,134,0,0" Grid.Row="1" VerticalAlignment="Top" Width="69" Click="DeleteButton_Click"/>
+        <TextBox Visibility="Collapsed" x:Name="idTextBox" HorizontalAlignment="Left" Margin="280,134,0,0" Grid.Row="1" TextWrapping="Wrap" VerticalAlignment="Top" Width="43" Height="20"/>
+    </Grid>
+</Window>
